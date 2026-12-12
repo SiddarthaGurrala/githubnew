@@ -2,6 +2,8 @@
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
+import { useNavigate } from "react-router-dom";
+
 
 import {
   Link2,
@@ -24,6 +26,7 @@ import "../styles/Register.css";
 export default function Register() {
 
   const [showPassword, setShowPassword] = useState(false);
+  const navigate = useNavigate();
 
   const [showConfirmPassword, setShowConfirmPassword] =
     useState(false);
@@ -47,10 +50,10 @@ export default function Register() {
   });
 
   const onSubmit = (_data: RegisterFormData) => {
-    // TODO: Connect backend registration API.
-    setSuccess(true);
-    reset();
-  };
+  // Demo navigation until backend registration is connected.
+  reset();
+  navigate("/login");
+};
 
   return (
     <main className="sl-register-page">
