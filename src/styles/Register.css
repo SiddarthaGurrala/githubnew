@@ -1,0 +1,275 @@
+
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/poppins/500.css";
+@import "@fontsource/poppins/600.css";
+@import "@fontsource/poppins/700.css";
+
+/* ShortLink Brand Colours */
+
+.sl-register-page {
+  --sl-primary: #101E38;
+  --sl-secondary: #2563EB;
+  --sl-background: #F0F5FC;
+  --sl-card: #FFFFFF;
+  --sl-text: #17233E;
+  --sl-success: #16A34A;
+  --sl-error: #DC2626;
+
+  --sl-muted: #64748B;
+  --sl-border: #CBD5E1;
+  --sl-hover: #1D4ED8;
+
+  --sl-input-radius: 8px;
+  --sl-card-radius: 12px;
+
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background: var(--sl-background);
+  color: var(--sl-text);
+  font-family: "Poppins", sans-serif;
+}
+
+.sl-register-page,
+.sl-register-page * {
+  box-sizing: border-box;
+}
+
+/* Registration Card */
+
+.sl-register-card {
+  width: 100%;
+  max-width: 440px;
+  background: var(--sl-card);
+  border-radius: var(--sl-card-radius);
+  padding: 32px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 8px 32px rgba(16, 30, 56, 0.08);
+}
+
+/* Brand Logo */
+
+.sl-register-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  color: var(--sl-primary);
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.sl-register-brand svg {
+  color: var(--sl-secondary);
+}
+
+/* Header */
+
+.sl-register-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.sl-register-header h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--sl-text);
+}
+
+.sl-register-header p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--sl-muted);
+}
+
+/* Form */
+
+.sl-register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sl-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sl-form-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--sl-text);
+}
+
+/* Input Fields */
+
+.sl-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid var(--sl-border);
+  border-radius: var(--sl-input-radius);
+  background: var(--sl-card);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.sl-input-wrapper > svg {
+  color: var(--sl-muted);
+  flex-shrink: 0;
+}
+
+.sl-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--sl-text);
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.sl-input-wrapper input::placeholder {
+  color: var(--sl-muted);
+}
+
+.sl-input-wrapper:focus-within {
+  border-color: var(--sl-secondary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.sl-input-wrapper:focus-within > svg {
+  color: var(--sl-secondary);
+}
+
+/* Password Toggle */
+
+.sl-password-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  padding: 4px;
+  color: var(--sl-muted);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.sl-password-toggle:hover {
+  color: var(--sl-secondary);
+}
+
+/* Register Button */
+
+.sl-register-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px;
+  margin-top: 4px;
+  border: none;
+  border-radius: var(--sl-input-radius);
+  background: var(--sl-secondary);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.sl-register-button:hover {
+  background: var(--sl-hover);
+}
+
+.sl-register-page button:focus-visible,
+.sl-register-page a:focus-visible {
+  outline: 2px solid var(--sl-secondary);
+  outline-offset: 3px;
+}
+
+/* Validation */
+
+.sl-input-wrapper.sl-input-error {
+  border-color: var(--sl-error);
+}
+
+.sl-error {
+  color: var(--sl-error);
+  font-size: 12px;
+}
+
+.sl-input-hint {
+  color: var(--sl-muted);
+  font-size: 11px;
+}
+
+.sl-success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  color: var(--sl-success);
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  border-radius: var(--sl-input-radius);
+  font-size: 12px;
+}
+
+.sl-success svg {
+  flex-shrink: 0;
+}
+
+/* Login Link */
+
+.sl-login-text {
+  text-align: center;
+  font-size: 13px;
+  color: var(--sl-muted);
+  margin: 24px 0 0;
+}
+
+.sl-login-text a {
+  color: var(--sl-secondary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sl-login-text a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+
+  .sl-register-page {
+    padding: 20px 12px;
+  }
+
+  .sl-register-card {
+    padding: 24px 20px;
+  }
+
+  .sl-register-header h1 {
+    font-size: 21px;
+  }
+
+  .sl-register-brand {
+    font-size: 23px;
+  }
+
+  .sl-input-wrapper input {
+    font-size: 16px;
+  }
+}
